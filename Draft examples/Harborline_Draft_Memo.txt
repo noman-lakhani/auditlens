@@ -1,0 +1,113 @@
+AI-Assisted Draft — Requires Auditor Review
+
+Preliminary variance analysis memorandum
+Harborline Supply Co. • Harborline demonstration
+December 31, 2024 vs December 31, 2025 • USD
+
+Purpose and scope
+Identify account movements for preliminary follow-up. Compared 30 account IDs. 9 met review rules.
+Sources: trial_balance_2024.xlsx and trial_balance_2025.xlsx
+Pre-closing fictional balances. Closing ledger not provided.
+
+Criteria (USD)
+Combined screens of 10,000 and 15%. Independent investigation threshold 25,000. Planning materiality 50,000 is contextual. Reversals, movements from zero and faster gross receivables growth can trigger review independently.
+
+Account relationships
+Gross receivables growth +14.40% vs net revenue growth +15.16%. No faster-growth trigger.
+
+Significant movements and proposed follow-up
+
+1010 • Operating cash • 2 · Medium
+Prior USD 120,000.00 → current USD 177,000.00. Change USD 57,000.00 (+47.50%). Planning level met.
+Trigger: The $57,000 increase meets the $25,000 investigation threshold. The $57,000 increase (47.50%) meets both screens ($10,000 and 15%).
+Draft basis: Rule-based
+Hypothesis: The increase in Operating cash warrants consideration of existence, rights, completeness. Possible drivers include changes in operating collections or payment timing or transfers between accounts near year-end. The cause has not been established.
+Assertions: Existence, rights, completeness
+Management inquiry: Please explain the increase in Operating cash (change of USD 57,000.00). To what extent, if any, did changes in operating collections or payment timing affect the balance? Please provide bank reconciliations, bank statements and transfer schedules.
+Suggested procedures: Confirm account ownership and balances directly with banks and reconcile outstanding items. Trace transfers through both bank accounts across year-end and compare recording dates.
+Outstanding: Request bank reconciliations, bank statements and transfer schedules. Management explanation and corroboration remain outstanding.
+
+1500 • Equipment • 2 · Medium
+Prior USD 260,000.00 → current USD 300,000.00. Change USD 40,000.00 (+15.38%). Planning level not met.
+Trigger: The $40,000 increase meets the $25,000 investigation threshold. The $40,000 increase (15.38%) meets both screens ($10,000 and 15%).
+Draft basis: Rule-based
+Hypothesis: The increase in Equipment warrants consideration of existence, rights, valuation. Possible drivers include changes in capital spending or disposals or changes in capitalization or depreciation timing. The cause has not been established.
+Assertions: Existence, rights, valuation
+Management inquiry: Please explain the increase in Equipment (change of USD 40,000.00). To what extent, if any, did changes in capital spending or disposals affect the balance? Please provide the fixed asset register, invoices, disposal approvals and depreciation schedules.
+Suggested procedures: Trace additions to invoices and asset records and check disposal authorizations. Inspect in-service dates and recalculate depreciation against approved useful lives.
+Outstanding: Request the fixed asset register, invoices, disposal approvals and depreciation schedules. Management explanation and corroboration remain outstanding.
+
+1510 • Accumulated depreciation • 2 · Medium
+Prior USD 80,000.00 → current USD 114,000.00. Change USD 34,000.00 (+42.50%). Planning level not met.
+Trigger: The $34,000 increase meets the $25,000 investigation threshold. The $34,000 increase (42.50%) meets both screens ($10,000 and 15%).
+Draft basis: Rule-based
+Hypothesis: The increase in Accumulated depreciation warrants consideration of valuation, accuracy, completeness. Possible drivers include changes in the depreciable asset base or changes in useful lives or in-service dates. The cause has not been established.
+Assertions: Valuation, accuracy, completeness
+Management inquiry: Please explain the increase in Accumulated depreciation (change of USD 34,000.00). To what extent, if any, did changes in the depreciable asset base affect the balance? Please provide the fixed asset register and depreciation rollforward.
+Suggested procedures: Reconcile opening accumulated depreciation, charges and disposals to closing records. Recalculate selected charges using supported service dates, methods and useful lives.
+Outstanding: Request the fixed asset register and depreciation rollforward. Management explanation and corroboration remain outstanding.
+
+2500 • Long-term debt • 2 · Medium
+Prior USD 140,000.00 → current USD 115,000.00. Change USD -25,000.00 (-17.86%). Planning level not met.
+Trigger: The $25,000 decrease meets the $25,000 investigation threshold. The $25,000 decrease (17.86%) meets both screens ($10,000 and 15%).
+Draft basis: Rule-based
+Hypothesis: The decrease in Long-term debt warrants consideration of completeness, obligations, classification. Possible drivers include scheduled repayments or drawdowns or refinancing or a change in maturity classification. The cause has not been established.
+Assertions: Completeness, obligations, classification
+Management inquiry: Please explain the decrease in Long-term debt (change of USD -25,000.00). To what extent, if any, did scheduled repayments or drawdowns affect the balance? Please provide lender statements, debt agreements and the repayment schedule.
+Suggested procedures: Reconcile principal movements to lender confirmations and bank activity. Inspect maturity and covenant terms and assess current versus long-term presentation.
+Outstanding: Request lender statements, debt agreements and the repayment schedule. Management explanation and corroboration remain outstanding.
+
+3100 • Beginning retained earnings • 2 · Medium
+Prior USD 100,000.00 → current USD 190,000.00. Change USD 90,000.00 (+90.00%). Planning level met.
+Trigger: The $90,000 increase meets the $25,000 investigation threshold. The $90,000 increase (90.00%) meets both screens ($10,000 and 15%).
+Draft basis: Rule-based
+Hypothesis: The increase in Beginning retained earnings warrants consideration of completeness, accuracy, classification. Possible drivers include the rollforward of prior earnings or distributions, capital activity or adjustments. The cause has not been established.
+Assertions: Completeness, accuracy, classification
+Management inquiry: Please explain the increase in Beginning retained earnings (change of USD 90,000.00). To what extent, if any, did the rollforward of prior earnings affect the balance? Please provide the final prior closing ledger, equity rollforward and authorizing minutes.
+Suggested procedures: Agree the opening amount to verified prior closing records and investigate differences. Trace equity entries to approvals and supporting schedules and check classification.
+Outstanding: Request the final prior closing ledger, equity rollforward and authorizing minutes. Management explanation and corroboration remain outstanding.
+
+4010 • Product sales • 2 · Medium
+Prior USD 920,000.00 → current USD 1,060,000.00. Change USD 140,000.00 (+15.22%). Planning level met.
+Trigger: The $140,000 increase meets the $25,000 investigation threshold. The $140,000 increase (15.22%) meets both screens ($10,000 and 15%).
+Draft basis: Rule-based
+Hypothesis: The increase in Product sales warrants consideration of occurrence, completeness, accuracy, cutoff. Possible drivers include changes in volume, price or product mix or shifts in the timing of delivery or service completion. The cause has not been established.
+Assertions: Occurrence, completeness, accuracy, cutoff
+Management inquiry: Please explain the increase in Product sales (change of USD 140,000.00). To what extent, if any, did changes in volume, price or product mix affect the balance? Please provide a sales bridge, contracts, invoices, fulfillment records and subsequent credits.
+Suggested procedures: Recalculate invoice prices against contracts and reconcile quantities to fulfillment records. Trace deliveries in both directions between source records and sales around year-end and inspect subsequent credits.
+Outstanding: Request a sales bridge, contracts, invoices, fulfillment records and subsequent credits. Management explanation and corroboration remain outstanding.
+
+5010 • Cost of goods sold • 2 · Medium
+Prior USD 510,000.00 → current USD 582,000.00. Change USD 72,000.00 (+14.12%). Planning level met.
+Trigger: The $72,000 increase meets the $25,000 investigation threshold.
+Draft basis: Rule-based
+Hypothesis: The increase in Cost of goods sold warrants consideration of accuracy, cutoff, completeness. Possible drivers include changes in sales volume or purchase costs or changes in inventory relief or production allocations. The cause has not been established.
+Assertions: Accuracy, cutoff, completeness
+Management inquiry: Please explain the increase in Cost of goods sold (change of USD 72,000.00). To what extent, if any, did changes in sales volume or purchase costs affect the balance? Please provide the gross margin bridge, purchase invoices and inventory movement records.
+Suggested procedures: Compare volume and unit cost trends with sales and recalculate the margin bridge. Trace inventory issues to related sales and test the allocation of production costs.
+Outstanding: Request the gross margin bridge, purchase invoices and inventory movement records. Management explanation and corroboration remain outstanding.
+
+1020 • Savings • 3 · Routine
+Prior USD 50,000.00 → current USD 65,000.00. Change USD 15,000.00 (+30.00%). Planning level not met.
+Trigger: The $15,000 increase (30.00%) meets both screens ($10,000 and 15%).
+Draft basis: Rule-based
+Hypothesis: The increase in Savings warrants consideration of existence, rights, completeness. Possible drivers include changes in operating collections or payment timing or transfers between accounts near year-end. The cause has not been established. This is a routine follow-up under the selected rules.
+Assertions: Existence, rights, completeness
+Management inquiry: Please explain the increase in Savings (change of USD 15,000.00). To what extent, if any, did changes in operating collections or payment timing affect the balance? Please provide bank reconciliations, bank statements and transfer schedules.
+Suggested procedures: Confirm account ownership and balances directly with banks and reconcile outstanding items. Trace transfers through both bank accounts across year-end and compare recording dates.
+Outstanding: Request bank reconciliations, bank statements and transfer schedules. Management explanation and corroboration remain outstanding.
+
+2010 • Accounts payable • 3 · Routine
+Prior USD 93,000.00 → current USD 107,000.00. Change USD 14,000.00 (+15.05%). Planning level not met.
+Trigger: The $14,000 increase (15.05%) meets both screens ($10,000 and 15%).
+Draft basis: Rule-based
+Hypothesis: The increase in Accounts payable warrants consideration of completeness, cutoff, accuracy. Possible drivers include changes in supplier terms or payment schedules or differences between receipt and invoice timing. The cause has not been established. This is a routine follow-up under the selected rules.
+Assertions: Completeness, cutoff, accuracy
+Management inquiry: Please explain the increase in Accounts payable (change of USD 14,000.00). To what extent, if any, did changes in supplier terms or payment schedules affect the balance? Please provide supplier statements, receiving reports, invoices and subsequent disbursements.
+Suggested procedures: Reconcile supplier statements and trace post-year-end payments to underlying liabilities. Match receipts near year-end to invoices and accruals and recalculate recorded amounts.
+Outstanding: Request supplier statements, receiving reports, invoices and subsequent disbursements. Management explanation and corroboration remain outstanding.
+
+Limitations
+No corroboration or completed procedures are implied. Review source mappings, exceptions and supporting records before use.
+
+AuditLens provides preliminary financial analytics and AI-assisted audit planning support. It does not perform an independent audit, verify management representations, establish materiality, or provide an audit opinion. All findings require professional judgment and appropriate supporting evidence.

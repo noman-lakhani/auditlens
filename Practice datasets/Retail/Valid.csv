@@ -1,0 +1,29 @@
+GL Code,Description,DR,CR,Classification,Fiscal Year
+0100,Cash,240000,0,Assets,2024
+0110,Trade receivables,45000,0,Assets,2024
+0120,Merchandise inventory,70000,0,Assets,2024
+0130,Equipment,120000,0,Assets,2024
+0135,Accumulated depreciation,0,20000,Contra-assets,2024
+0200,Accounts payable,0,55000,Liabilities,2024
+0250,Long-term debt,0,120000,Liabilities,2024
+0300,Share capital,0,130000,Equity,2024
+0310,Beginning retained earnings,0,85000,Equity,2024
+0400,Store sales,0,510000,Revenue,2024
+0410,Sales allowances,10000,0,Contra-revenue,2024
+0500,Cost of goods sold,350000,0,Expenses,2024
+0510,Store rent,75000,0,Expenses,2024
+0520,Depreciation expense,10000,0,Expenses,2024
+0100,Cash,290000,0,Assets,2025
+0110,Trade receivables,85000,0,Assets,2025
+0120,Merchandise inventory,80000,0,Assets,2025
+0130,Equipment,125000,0,Assets,2025
+0135,Accumulated depreciation,0,30000,Contra-assets,2025
+0200,Accounts payable,0,70000,Liabilities,2025
+0250,Long-term debt,0,110000,Liabilities,2025
+0300,Share capital,0,130000,Equity,2025
+0310,Beginning retained earnings,0,150000,Equity,2025
+0400,Store sales,0,575000,Revenue,2025
+0410,Sales allowances,15000,0,Contra-revenue,2025
+0500,Cost of goods sold,375000,0,Expenses,2025
+0510,Store rent,85000,0,Expenses,2025
+0520,Depreciation expense,10000,0,Expenses,2025

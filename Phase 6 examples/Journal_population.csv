@@ -1,0 +1,13 @@
+Journal ID,Posting date,Transaction date,Account number,Account description,DR,CR,Preparer ID,Journal description,Source
+J01,2025-12-20,2025-12-20,600,Maintenance,1250,0,staff,Practice entry J01,System
+J01,2025-12-20,2025-12-20,200,Payables,0,1250,staff,Practice entry J01,System
+J02,2025-12-25,2025-12-25,600,Maintenance,12500,0,staff,Practice entry J02,System
+J02,2025-12-25,2025-12-25,100,Cash,0,12500,staff,Practice entry J02,System
+J03,2025-12-31,2025-12-31,110,Trade receivables,30000,0,temp,Practice entry J03,Manual
+J03,2025-12-31,2025-12-31,100,Cash,10000,0,temp,Practice entry J03,Manual
+J03,2025-12-31,2025-12-31,400,Revenue,0,40000,temp,Practice entry J03,Manual
+J04,2025-12-31,2025-12-31,110,Trade receivables,30000,0,temp,Practice entry J04,Manual
+J04,2025-12-31,2025-12-31,100,Cash,10000,0,temp,Practice entry J04,Manual
+J04,2025-12-31,2025-12-31,400,Revenue,0,40000,temp,Practice entry J04,Manual
+J05,2025-12-10,2025-12-10,200,Payables,1300,0,staff,Practice entry J05,System
+J05,2025-12-10,2025-12-10,100,Cash,0,1300,staff,Practice entry J05,System
